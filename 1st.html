@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- PRZYCISKI (w data-link wpisujesz wybrany przez siebie adres) -->
+    <button class="share-btn" data-link="https://satonokyj.github.io/christmass-card/shared.html">
+    Share it with an important person
+    </button><br><br>
+
+    <script>
+    document.querySelectorAll('.share-btn').forEach(button => {
+        button.addEventListener('click', async () => {
+            // Pobranie linku z klikniętego przycisku
+            const urlToShare = button.getAttribute('data-link');
+
+            try {
+                await navigator.clipboard.writeText(urlToShare);
+                alert('Link copied to clipboard: ' + urlToShare);
+            } catch (err) {
+                // Przeglądarka zablokowała schowek – pokazujemy link do ręcznego skopiowania
+                alert('Copy this link: ' + urlToShare);
+            }
+        });
+    });
+    </script>
+  </body>
+</html>

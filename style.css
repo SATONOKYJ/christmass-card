@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+}
+
+.share-btn {
+  margin-top: 10%;
+  background-color: aqua;
+  width: 85%;
+  justify-content: center;
+}
+
+h2 {
+  background: linear-gradient(45deg, aqua, magenta);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+a {
+    background: linear-gradient(90deg, chartreuse, rgb(0, 195, 255));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.p {
+  font-size: 25px !important;
+}
+
+h1 {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+}
